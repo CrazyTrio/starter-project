@@ -1,0 +1,25 @@
+/* ألوان موقعك — غيّريها كما تشائين */
+:root {
+  --bg: #0f0f1a;
+  --text: #e8e8f0;
+  --accent: #a78bfa;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Segoe UI', Arial, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  text-align: center;
+  padding: 2rem;
+}
+
+h1 { color: var(--accent); margin-bottom: 1rem; }
